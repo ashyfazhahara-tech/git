@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Hitung Nilai</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Biodata</a>
+        <a href="nilai.html">Grade</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Hitung Nilai Akhir</h2>
+
+    <label>Pilih Mata Kuliah</label>
+    <select id="matkul">
+        <option>Matematika</option>
+        <option>Pemrograman Web</option>
+        <option>Basis Data</option>
+    </select>
+
+    <h3>Input Nilai</h3>
+
+    <label>Tugas (20%)</label>
+    <input type="number" id="tugas">
+
+    <label>Kuis (15%)</label>
+    <input type="number" id="kuis">
+
+    <label>UTS (25%)</label>
+    <input type="number" id="uts">
+
+    <label>UAS (35%)</label>
+    <input type="number" id="uas">
+
+    <label>Absensi (5%)</label>
+    <input type="number" id="absen">
+
+    <button onclick="hitungNilai()">Hitung Nilai</button>
+
+    <hr>
+
+    <h3>Hasil</h3>
+    <p><b>Nilai Akhir:</b> <span id="nilaiAkhir">-</span></p>
+    <p><b>Grade:</b> <span id="grade">-</span></p>
+
+</div>
+
+<footer>
+    <p>Nama & NIM - 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>

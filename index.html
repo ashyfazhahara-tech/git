@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Biodata</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<header>
+    <nav>
+        <a href="index.html">Biodata</a>
+        <a href="nilai.html">Nilai</a>
+    </nav>
+</header>
+
+<div class="container">
+    <h2>Biodata Diri</h2>
+
+    <img src="img cipa.jpg" class="foto" alt="Foto Profil">
+
+    <p><b>Nama:</b> <span id="namaDisplay">Nama Anda</span></p>
+    <p><b>NIM:</b> <span id="nimDisplay">123456789</span></p>
+    <p><b>Program Studi:</b> <span id="prodiDisplay">Informatika</span></p>
+    <p><b>Jenis Kelamin:</b> <span id="jkDisplay">Laki-laki</span></p>
+
+    <hr>
+
+    <h3>Ubah Biodata</h3>
+    <form>
+        <label>Nama Lengkap</label>
+        <input type="text" id="nama">
+
+        <label>NIM</label>
+        <input type="text" id="nim">
+
+        <label>Jenis Kelamin</label>
+        <select id="jk">
+            <option value="Laki-laki">Laki-laki</option>
+            <option value="Perempuan">Perempuan</option>
+        </select>
+
+        <label>Program Studi</label>
+        <input type="text" id="prodi">
+
+        <button type="button" onclick="updateBio()">Update Profil</button>
+    </form>
+
+    <hr>
+
+    <h3>Topik Bebas</h3>
+    <ul>
+        <li>Hobi: Musik & Nonton</li>
+        <li>Keahlian: Web Programming</li>
+        <li>Cita-cita: Software Engineer</li>
+    </ul>
+</div>
+
+<footer>
+    <p>Biodata - 2025</p>
+</footer>
+
+<script src="script.js"></script>
+</body>
+</html>
